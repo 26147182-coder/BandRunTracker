@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.anatus.bandruntracker"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.anatus.bandruntracker"
